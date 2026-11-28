@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — RideBridge</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #e85d04;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f141e;
+        --card: #171f2e;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #2c3548;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 32px auto;
+      padding: 32px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    h1 { margin-top: 0; font-size: 1.9rem; color: var(--accent); }
+    h2 { margin-top: 1.8rem; font-size: 1.2rem; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 2px 5px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for RideBridge</h1>
+    <p><strong>Package Name:</strong> <code>com.ridebridge.android</code><br />
+       <strong>Effective Date:</strong> November 28, 2026</p>
+
+    <p>
+      RideBridge is a Bluetooth Low Energy (BLE) virtual shifting bridge connecting Zwift Ride handlebar controllers
+      to compatible smart bike trainers. This Privacy Policy explains how RideBridge handles information on your device.
+    </p>
+
+    <h2>1. Data Collection and Sharing</h2>
+    <p>
+      <strong>RideBridge does not collect, store on external servers, sell, or share any personal or usage data.</strong>
+      The application contains no user accounts, no cloud telemetry, no third-party analytics SDKs, and
+      in release v1.0.0, <strong>advertisements and Advertising ID access are disabled</strong>.
+    </p>
+
+    <h2>2. Local-Only Device Storage</h2>
+    <p>
+      Preferences you configure—such as selected BLE trainer and controller identifiers, virtual drivetrain
+      presets, shift style, theme mode, and app language—are stored strictly locally on your device using Android
+      Jetpack DataStore. This local data never leaves your device and is deleted when you uninstall the app or
+      clear app storage.
+    </p>
+
+    <h2>3. Android Permissions Used</h2>
+    <ul>
+      <li>
+        <strong>Bluetooth (<code>BLUETOOTH_SCAN</code> with <code>neverForLocation</code>, <code>BLUETOOTH_CONNECT</code>):</strong>
+        Used solely to discover, pair, and communicate with your Zwift Ride handlebar controllers and FTMS / smart bike trainer.
+      </li>
+      <li>
+        <strong>Location on Android 8–11 (<code>ACCESS_FINE_LOCATION</code>, <code>maxSdkVersion=30</code>):</strong>
+        Requested only on older Android versions where the operating system requires location permission to perform BLE device scanning.
+        RideBridge never accesses, reads, stores, or transmits GPS or physical location coordinates.
+      </li>
+      <li>
+        <strong>Foreground Service &amp; Notifications (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code>, <code>POST_NOTIFICATIONS</code>):</strong>
+        Used to keep the live BLE controller-to-trainer bridge active in the background while riding and display an ongoing status notification.
+      </li>
+      <li>
+        <strong>Network (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong>
+        Declared in the app manifest for optional future ad integration, which is disabled in release v1.0.0.
+      </li>
+    </ul>
+
+    <h2>4. Children's Privacy</h2>
+    <p>
+      RideBridge is intended for general audiences (18 and over) using indoor cycling equipment and is not directed
+      to children under 13. We do not knowingly collect personal information from children.
+    </p>
+
+    <h2>5. Third-Party Compatibility Notice</h2>
+    <p>
+      RideBridge is an independent third-party utility and is not affiliated with, sponsored by, or endorsed by
+      Zwift, Inc., Shimano, or SRAM. All product names are trademarks of their respective owners.
+    </p>
+
+    <h2>6. Contact &amp; Updates</h2>
+    <p>
+      If you have questions about this Privacy Policy, contact us at
+      <a href="mailto:prism6production@gmail.com">prism6production@gmail.com</a>.
+      Source code is available at
+      <a href="https://github.com/paulwongkwan/RideBridgeAndroid">github.com/paulwongkwan/RideBridgeAndroid</a>.
+    </p>
+  </main>
+</body>
+</html>
