@@ -60,22 +60,40 @@
 
     <p>
       RideBridge is a Bluetooth Low Energy (BLE) virtual shifting bridge connecting Zwift Ride handlebar controllers
-      to compatible smart bike trainers. This Privacy Policy explains how RideBridge handles information on your device.
+      to compatible smart bike trainers. This Privacy Policy explains what data is processed when you use RideBridge.
     </p>
 
-    <h2>1. Data Collection and Sharing</h2>
+    <h2>1. Third-Party Services (Advertising &amp; Analytics)</h2>
     <p>
-      <strong>RideBridge does not collect, store on external servers, sell, or share any personal or usage data.</strong>
-      The application contains no user accounts, no cloud telemetry, no third-party analytics SDKs, and
-      in release v1.0.0, <strong>advertisements and Advertising ID access are disabled</strong>.
+      RideBridge does not require user accounts and does not collect your name, email address, or cycling workout files.
+      However, starting in version 1.1.0, RideBridge uses Google services that automatically collect certain device and
+      usage identifiers over encrypted HTTPS connections:
+    </p>
+    <ul>
+      <li>
+        <strong>Google AdMob:</strong> Displays banner advertisements in the bottom bar. AdMob may collect and process
+        your Android Advertising ID (AAID), IP address (for coarse region/fraud checks), device identifiers, and ad
+        interaction telemetry to serve, measure, and personalize or contextualize ads. You can reset or delete your
+        Advertising ID or opt out of personalized ads in <em>Android Settings &rarr; Privacy &rarr; Ads</em> (or
+        <em>Google Settings &rarr; Ads</em>).
+      </li>
+      <li>
+        <strong>Google Analytics for Firebase:</strong> Collects aggregated app interaction events (such as screen views,
+        drivetrain preset/shift-style selection, BLE device link status events, and preference toggles), crash/performance
+        diagnostics, and a Firebase App Instance ID to help improve app reliability and features.
+      </li>
+    </ul>
+    <p>
+      You can review how Google processes data in its services at
+      <a href="https://policies.google.com/privacy" rel="noopener noreferrer">policies.google.com/privacy</a> and
+      <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>.
     </p>
 
     <h2>2. Local-Only Device Storage</h2>
     <p>
       Preferences you configure—such as selected BLE trainer and controller identifiers, virtual drivetrain
-      presets, shift style, theme mode, and app language—are stored strictly locally on your device using Android
-      Jetpack DataStore. This local data never leaves your device and is deleted when you uninstall the app or
-      clear app storage.
+      presets, shift style, theme mode, and app language—are stored locally on your device using Android Jetpack
+      DataStore. This configuration data stays on your device and is removed when you uninstall the app or clear app storage.
     </p>
 
     <h2>3. Android Permissions Used</h2>
@@ -94,8 +112,8 @@
         Used to keep the live BLE controller-to-trainer bridge active in the background while riding and display an ongoing status notification.
       </li>
       <li>
-        <strong>Network (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong>
-        Declared in the app manifest for optional future ad integration, which is disabled in release v1.0.0.
+        <strong>Network &amp; Advertising ID (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>AD_ID</code>):</strong>
+        Used to load banner ads via Google AdMob and deliver aggregated analytics events to Firebase Analytics.
       </li>
     </ul>
 
@@ -115,8 +133,6 @@
     <p>
       If you have questions about this Privacy Policy, contact us at
       <a href="mailto:prism6production@gmail.com">prism6production@gmail.com</a>.
-      Source code is available at
-      <a href="https://github.com/paulwongkwan/RideBridgeAndroid">github.com/paulwongkwan/RideBridgeAndroid</a>.
     </p>
   </main>
 </body>
